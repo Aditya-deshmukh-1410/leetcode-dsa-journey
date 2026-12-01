@@ -457,6 +457,7 @@ Check out [`basic_logic_problems_100`](https://github.com/Aditya-deshmukh-1410/b
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Aditya-deshmukh-1410/leetcode-dsa-journey/tree/master/0204-count-primes) |
+| [1291-sequential-digits](https://github.com/Aditya-deshmukh-1410/leetcode-dsa-journey/tree/master/1291-sequential-digits) |
 ## Primality Test
 |  |
 | ------- |
